@@ -1,0 +1,2 @@
+# um-gam
+open word
